@@ -3,8 +3,8 @@ export default function StructuredData() {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Kwabena Kwayisi Kissiedu',
-    url: 'https://kkkissiedu.com',
-    image: 'https://kkkissiedu.com/og-image.png',
+    url: 'https://kwabenakissiedu.com',
+    image: 'https://kwabenakissiedu.com/og-image.png',
     jobTitle: 'Structural Engineer & ML Researcher',
     description:
       'First Class Civil Engineer applying Physics-Informed AI, structural analysis, and 3D design to infrastructure challenges in Ghana.',
@@ -40,7 +40,7 @@ export default function StructuredData() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Kwabena Kissiedu — Portfolio',
-    url: 'https://kkkissiedu.com',
+    url: 'https://kwabenakissiedu.com',
   };
 
   return (

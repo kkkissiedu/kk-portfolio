@@ -21,7 +21,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kkkissiedu.com"),
+  metadataBase: new URL("https://kwabenakissiedu.com"),
   icons: {
     icon: [{ url: "/favicon.ico" }],
   },
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Kwabena Kissiedu | Structural Engineer, ML Researcher, 3D Designer",
     description:
       "Civil Engineer building AI-driven tools for safer infrastructure — from structural analysis to Physics-Informed Neural Networks and 3D synthetic data generation.",
-    url: "https://kkkissiedu.com",
+    url: "https://kwabenakissiedu.com",
     siteName: "Kwabena Kissiedu",
     images: [
       {
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     images: ["/og-image.png"],
   },
   alternates: {
-    canonical: "https://kkkissiedu.com",
+    canonical: "https://kwabenakissiedu.com",
   },
 };
 
